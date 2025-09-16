@@ -1,0 +1,2 @@
+(Tool, for<'a> fn(&'a DnsService, Parameters<DnsLookupRequest>) -> Pin<Box<(dyn Future<Output = Result<rmcp::model::CallToolResult, ServiceError>> + Send + 'a)>> {DnsService::dns_lookup})
+(Tool, for<'a> fn(&'a DnsService, Parameters<DnsLookupRequest>) -> Pin<Box<(dyn Future<Output = Result<rmcp::model::CallToolResult, ServiceError>> + Send + 'a)>> {DnsService::dns_lookup}): IntoToolRoute<DnsService, _>

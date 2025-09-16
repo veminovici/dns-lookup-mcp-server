@@ -1,0 +1,2 @@
+(Tool, for<'a> fn(&'a DnsService, {type error}) -> Pin<Box<(dyn Future<Output = ()> + Send + 'a)>> {DnsService::dns_lookup})
+(Tool, for<'a> fn(&'a DnsService, {type error}) -> Pin<Box<(dyn Future<Output = ()> + Send + 'a)>> {DnsService::dns_lookup}): IntoToolRoute<DnsService, _>

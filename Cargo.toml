@@ -1,0 +1,11 @@
+[workspace]
+members = ["dns-lookup-mcp-server"]
+resolver = "2"
+
+[workspace.dependencies]
+tokio = { version = "1.0", features = ["full"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = { version = "1.0.145" }
+anyhow = "1.0"
+tracing = "0.1"
+tracing-subscriber = "0.3"
